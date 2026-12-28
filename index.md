@@ -4,6 +4,7 @@ Newest first. Each review is script output; a notes file, when present, was writ
 
 | Week | New items | Review | Bibliography | Log | Notes |
 |---|---|---|---|---|---|
+| 2026-W52 | 393 | [review](reviews/2026-W52.md) | [bib](bib/2026-W52.bib) | [log](provenance/2026-W52.log.md) |  |
 | 2026-W51 | 923 | [review](reviews/2026-W51.md) | [bib](bib/2026-W51.bib) | [log](provenance/2026-W51.log.md) |  |
 | 2026-W49 | 527 | [review](reviews/2026-W49.md) | [bib](bib/2026-W49.bib) | [log](provenance/2026-W49.log.md) |  |
 | 2026-W48 | 439 | [review](reviews/2026-W48.md) | [bib](bib/2026-W48.bib) | [log](provenance/2026-W48.log.md) |  |
